@@ -7,7 +7,7 @@ export const config: WebdriverIO.Config = {
     // ============
     // Specs
     // ============
-    specs: ["../tests/specs/**/app*.spec.ts"],
+    specs: ["../tests/specs/app.login.spec.ts"],
 
     // ============
     // Capabilities
@@ -16,30 +16,10 @@ export const config: WebdriverIO.Config = {
     // https://github.com/appium/appium-uiautomator2-driver
     capabilities: [
         {
-            // The defaults you need to have in your config
-            platformName: "Android",
-            "wdio:maxInstances": 1,
-            // For W3C the appium capabilities need to have an extension prefix
-            // This is `appium:` for all Appium Capabilities which can be found here
-
-            //
-            // NOTE: Change this name according to the Emulator you have created on your local machine
-            "appium:deviceName": "Pixel_8_Pro_Android_15_API_35",
-            //
-            // NOTE: Change this version according to the Emulator you have created on your local machine
-            "appium:platformVersion": "15.0",
-            "appium:orientation": "PORTRAIT",
+            "platformName": "Android",
             "appium:automationName": "UiAutomator2",
-            // The path to the app
-            "appium:app": join(
-                process.cwd(),
-                "apps",
-                //
-                // NOTE: Change this name according to the app version you downloaded
-                "android.wdio.native.app.v2.0.0.apk"
-            ),
-            "appium:appWaitActivity": "com.wdiodemoapp.MainActivity",
-            "appium:newCommandTimeout": 240,
+            "appium:appActivity": ".Settings",
+            "appium:appPackage": "com.android.settings",
         },
     ],
 };

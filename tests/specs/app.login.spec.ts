@@ -1,39 +1,79 @@
-import TabBar from '../screenobjects/components/TabBar.js';
-import LoginScreen from '../screenobjects/LoginScreen.js';
-import NativeAlert from '../screenobjects/components/NativeAlert.js';
+import LoginScreen from "../screenobjects/LoginScreen.js";
 
-describe('WebdriverIO and Appium, when interacting with a login form,', () => {
-    beforeEach(async () => {
-        await TabBar.waitForTabBarShown();
-        await TabBar.openLogin();
-        await LoginScreen.waitForIsShown(true);
+describe('test setting', () => {
+    it('open settings', async () => {
+        await browser.pause(3000);
+        await LoginScreen.connection.waitForDisplayed();
+        await LoginScreen.connection.click();
+        await browser.pause(1000);
+        await driver.back();
+        await LoginScreen.bluetooth.waitForDisplayed();
+        await LoginScreen.bluetooth.click();
+        await browser.pause(1000);
+        await driver.back();
+        await LoginScreen.wallpaper.waitForDisplayed();
+        await LoginScreen.wallpaper.click();
+        await browser.pause(1000);
+        await driver.back();
+        await LoginScreen.display.waitForDisplayed();
+        await LoginScreen.display.click();
+        await browser.pause(1000);
+        await driver.back();
+        await LoginScreen.sound.waitForDisplayed();
+        await LoginScreen.sound.click();
+        await browser.pause(1000);
+        await driver.back();
+        await LoginScreen.notifications.waitForDisplayed();
+        await LoginScreen.notifications.click();
+        await browser.pause(1000);
+        await driver.back();
+        await LoginScreen.feature.waitForDisplayed();
+        await LoginScreen.feature.click();
+        await browser.pause(1000);
+        await driver.back();
+        await LoginScreen.apps.waitForDisplayed();
+       await LoginScreen.apps.click();
+       await browser.pause(1000);
+       await driver.back();
+        await LoginScreen.security.waitForDisplayed();
+       await LoginScreen.security.click();
+       await browser.pause(1000);
+       await driver.back();
+        await LoginScreen.location.waitForDisplayed();
+       await LoginScreen.location.click();
+       await browser.pause(1000);
+       await driver.back();
+        await LoginScreen.safety.waitForDisplayed();
+       await LoginScreen.safety.click();
+       await browser.pause(1000);
+       await driver.back();
+        await LoginScreen.storage.waitForDisplayed();
+       await LoginScreen.storage.click();
+       await browser.pause(1000);
+       await driver.back();
+        await LoginScreen.accessibility.waitForDisplayed();
+       await LoginScreen.accessibility.click();
+       await browser.pause(1000);
+       await driver.back();
+        await LoginScreen.control.waitForDisplayed();
+       await LoginScreen.control.click();
+       await browser.pause(1000);
+       await driver.back();
+        await LoginScreen.system.waitForDisplayed();
+       await LoginScreen.system.click();
+       await browser.pause(1000);
+       await driver.back();
+        await LoginScreen.aboutphone.waitForDisplayed();
+       await LoginScreen.aboutphone.click();
+       await browser.pause(1000);
+       await driver.back();
+        await LoginScreen.useraccount.waitForDisplayed();
+       await LoginScreen.useraccount.click();
+       await browser.pause(1000);
+       await driver.back();
+        await LoginScreen.google.waitForDisplayed();
+       await LoginScreen.google.click();
+       await browser.pause(1000);
     });
 
-    it('should be able login successfully', async () => {
-        // Always make sure you are on the right tab
-        await LoginScreen.tapOnLoginContainerButton();
-        // Submit the data
-        await LoginScreen.submitLoginForm({ username: 'test@webdriver.io', password: 'Test1234!' });
-        // Wait for the alert and validate it
-        await NativeAlert.waitForIsShown();
-        await expect(await NativeAlert.text()).toContain('Success');
-
-        // Close the alert
-        await NativeAlert.topOnButtonWithText('OK');
-        await NativeAlert.waitForIsShown(false);
-    });
-
-    it('should be able sign up successfully', async () => {
-        // Always make sure you are on the right tab
-        await LoginScreen.tapOnSignUpContainerButton();
-        // Submit the data
-        await LoginScreen.submitSignUpForm({ username: 'test@webdriver.io', password: 'Test1234!' });
-        // Wait for the alert and validate it
-        await NativeAlert.waitForIsShown();
-        await expect(await NativeAlert.text()).toContain('Signed Up');
-
-        // Close the alert
-        await NativeAlert.topOnButtonWithText('OK');
-        await NativeAlert.waitForIsShown(false);
-    });
-});
+})
