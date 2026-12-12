@@ -7,7 +7,7 @@ export const config: WebdriverIO.Config = {
     // ============
     // Specs
     // ============
-    specs: ["../tests/specs/app.login.spec.ts"],
+    specs: ["../tests/specs/appiumpractice.spec.ts"],
 
     // ============
     // Capabilities
@@ -18,8 +18,8 @@ export const config: WebdriverIO.Config = {
         {
             "platformName": "Android",
             "appium:automationName": "UiAutomator2",
-            "appium:appActivity": ".Settings",
-            "appium:appPackage": "com.android.settings",
+            "appium:appActivity": ".MainActivity",
+            "appium:appPackage": "com.expandtesting.practice",
         },
     ],
 };

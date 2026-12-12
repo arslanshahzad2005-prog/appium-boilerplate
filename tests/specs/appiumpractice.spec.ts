@@ -1,0 +1,110 @@
+import appiumtest from "../screenobjects/appiumtest.js";
+
+describe('test appium practice app',()=>{
+    it('open practice app',async()=>{
+        await browser.pause(3000);
+       //counter
+        await appiumtest.counter.waitForDisplayed();
+        await appiumtest.counter.click();
+        await browser.pause(2000);
+
+        await appiumtest.increment.waitForDisplayed();
+        await appiumtest.increment.click();
+          await appiumtest.increment.click(); 
+            await appiumtest.increment.click();
+              await appiumtest.increment.click();
+                await appiumtest.increment.click();
+                  await appiumtest.increment.click();
+                   await appiumtest.increment.click();
+                    await appiumtest.increment.click();
+                     await appiumtest.increment.click();
+                      await appiumtest.increment.click();
+           await appiumtest.decrement.waitForDisplayed();
+                   await appiumtest.decrement.click();   
+                      await appiumtest.decrement.click();     
+                         await appiumtest.decrement.click();   
+                            await appiumtest.decrement.click();   
+                               await appiumtest.decrement.click();   
+                                  await appiumtest.decrement.click();   
+        await appiumtest.reset.waitForDisplayed();
+        await appiumtest.reset.click();   
+        await driver.back();
+                //scale image
+          await appiumtest.scaleimage.waitForDisplayed();
+          await appiumtest.scaleimage.click();    
+          await browser.pause(3000); 
+          await driver.back();
+          //echo message
+          await appiumtest.echomessage.waitForDisplayed();
+          await appiumtest.echomessage.click();
+          await appiumtest.echoname.click();
+          await appiumtest.back.click();
+              //drag drop
+        await appiumtest.dragdrop.waitForDisplayed();
+        await appiumtest.dragdrop.click();     
+        await appiumtest.click.click();
+        await appiumtest.click1.click();
+        await driver.back();   
+        //languages
+        await appiumtest.language.click();
+        await appiumtest.select.click();
+        await appiumtest.submit.click();
+        await appiumtest.clear.click();
+        await driver.back();
+       // dialouges
+        await appiumtest.alertdialouge.waitForDisplayed();
+        await appiumtest.alertdialouge.click();
+      
+        await appiumtest.ok.click();   
+      
+       // country lists
+        await appiumtest.countrylist.waitForDisplayed();
+        await appiumtest.countrylist.click();
+        await appiumtest.afghanistan.waitForDisplayed();
+        await appiumtest.afghanistan.click();
+   
+        await driver.back();
+       await driver.back();
+        //webview
+         await appiumtest.webview.waitForDisplayed();
+        await appiumtest.webview.click();
+        await browser.pause(3000);
+        await driver.back();
+        //gesture demo
+         await appiumtest.gesturedemo.waitForDisplayed();
+        await appiumtest.gesturedemo.click();
+        await browser.pause(3000);
+     
+        await appiumtest.tap.click();
+          await appiumtest.swipe.click();
+        // await browser.pause(3000);
+        await driver.back();
+        //animation
+         await appiumtest.animation.waitForDisplayed();
+        await appiumtest.animation.click();
+          await browser.pause(3000);
+         await appiumtest.fadeout.click();
+           await browser.pause(3000);
+          await appiumtest.slidemessage.click(); 
+            await browser.pause(3000);
+          // await appiumtest.repeatanimation.click();
+          //   await browser.pause(1000);
+          //  await appiumtest.activity.click();
+          //    await browser.pause(3000);
+             await driver.back();
+            // touchme
+            
+          await appiumtest.touchme.click();
+          await appiumtest.touch.click();
+          await appiumtest.rerset.click();
+             await browser.pause(3000);
+             await driver.back();
+//expand bank
+            await appiumtest.bank.click();
+          await appiumtest.login.click();
+          await appiumtest.close.click();
+             await browser.pause(3000);
+             await driver.back();
+        
+    })
+})
