@@ -36,3 +36,5 @@ export const config: WebdriverIO.Config = {
         },
     ],
 };
+    ],
+};
