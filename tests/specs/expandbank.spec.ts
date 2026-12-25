@@ -3,9 +3,11 @@ import appiumtest from "../screenobjects/appiumtest.js";
 describe('test appium practice app', () => {
     it('open practice app', async () => {
         await appiumtest.bank.click();
+        //login
         await appiumtest.username.setValue('practice');
         await appiumtest.password.setValue('practice');
         await appiumtest.login.click();
+        //paement
         await appiumtest.makepayement.click();
         await appiumtest.phone.setValue('03187750683');
         await appiumtest.phone.setValue('03187750683');
@@ -14,6 +16,7 @@ describe('test appium practice app', () => {
         await appiumtest.countrymoney.setValue('spain');
         await appiumtest.sendpayement.click();
         await appiumtest.yes.click();
+        //expense report
         await appiumtest.expensereport.click();
         await appiumtest.add.click();
         await appiumtest.back1.click();
