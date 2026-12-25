@@ -8,9 +8,9 @@ class appium extends page{
     }
     
                              //drag and drop
-    get back(){
-        return $('//android.widget.ImageButton[@content-desc="Navigate up"]');
-    }
+    // get back(){
+    //     return $('//android.widget.ImageButton[@content-desc="Navigate up"]');
+    // }
     get dragdrop(){
         return $('//android.widget.Button[@content-desc="go-to-drag-drop-screen"]');
     }
